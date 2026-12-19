@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}GAMEZONE | Play Online{% endblock %}
+{% block content %}
+<section class="hero">
+  <p class="eyebrow">YOUR PLAYGROUND STARTS HERE</p>
+  <h1>Level up your <span>game.</span></h1>
+  <p>Five games. Five challenges. One place to play.</p>
+  <a class="primary-btn" href="#games">Explore games ↓</a>
+</section>
+<section id="games">
+  <div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR ARENA</p><h2>Featured games</h2></div><a href="/scoreboard">View scoreboard →</a></div>
+  <div class="game-grid">
+    <a class="game-card" href="/game/tic-tac-toe"><div class="game-art art-xo">⭕ × ❌</div><h3>Tic Tac Toe</h3><p>Challenge a friend in this classic strategy game.</p><span>Play now ↗</span></a>
+    <a class="game-card" href="/game/chess"><div class="game-art art-chess">♞ ♛ ♜</div><h3>Chess</h3><p>Think ahead, protect your king, and checkmate.</p><span>Play now ↗</span></a>
+    <a class="game-card" href="/game/driving-simulator"><div class="game-art art-drive">🏎️</div><h3>Driving Simulator</h3><p>Dodge traffic and see how far you can drive.</p><span>Play now ↗</span></a>
+    <a class="game-card" href="/game/pool"><div class="game-art art-pool">🎱</div><h3>Pool</h3><p>Line up your shot and pocket the balls.</p><span>Play now ↗</span></a>
+    <a class="game-card" href="/game/carromboard"><div class="game-art art-carrom">🔴 ⚪ ⚫</div><h3>Carromboard</h3><p>Aim, strike, and pocket the carrom coins.</p><span>Play now ↗</span></a>
+  </div>
+</section>
+{% endblock %}

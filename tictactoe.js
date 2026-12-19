@@ -1,0 +1,4 @@
+let ttt=Array(9).fill(""),turn="X",finished=false,tttScore=0;
+const wins=[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]];
+document.querySelectorAll(".ttt-cell").forEach(b=>b.addEventListener("click",()=>{const i=+b.dataset.cell;if(finished||ttt[i])return;ttt[i]=turn;b.textContent=turn;b.classList.add(turn.toLowerCase());const win=wins.find(w=>w.every(x=>ttt[x]===turn));if(win){finished=true;tttScore+=10;setScore(tttScore);setMessage(turn+" wins! +10 points");win.forEach(x=>document.querySelector(`[data-cell="${x}"]`).classList.add("winner"));}else if(ttt.every(Boolean)){finished=true;setMessage("Draw! Start another round.");}else{turn=turn==="X"?"O":"X";setMessage(turn+" to move.");}}));
+function resetTtt(){ttt=Array(9).fill("");turn="X";finished=false;document.querySelectorAll(".ttt-cell").forEach(b=>{b.textContent="";b.className="ttt-cell"});setMessage("X to move.");}

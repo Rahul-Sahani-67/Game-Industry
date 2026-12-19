@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Scoreboard | GAMEZONE{% endblock %}
+{% block content %}
+<section class="page-head"><p class="eyebrow">THE LEADERBOARD</p><h1>Hall of <span>Players</span></h1><p>Scores submitted from all five games.</p></section>
+<div class="panel">
+  <div class="table-wrap"><table><thead><tr><th>#</th><th>Player</th><th>Game</th><th>Points</th><th>Date</th></tr></thead><tbody id="scoreRows"><tr><td colspan="5">Loading scores…</td></tr></tbody></table></div>
+  <p class="muted small">Scores are stored by the Flask server in scores.json on this computer.</p>
+</div>
+{% endblock %}
+{% block scripts %}<script>loadScoreboard();</script>{% endblock %}
